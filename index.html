@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ELSHARKAWY.EXE — Full Stack Developer</title>
+<link rel="icon" type="image/png" href="assets/images/favicon.png">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<div id="screen">
+  <!-- Status bar -->
+  <div id="statusbar">
+    <span><span class="blink-dot"></span>MS-DOS 6.22 | ALEX.EXE PORTFOLIO v1.0</span>
+    <span id="clock">--:--:--</span>
+  </div>
+
+  <!-- Scrollable terminal output -->
+  <div id="terminal">
+    <div id="boot">
+      <div class="title-ascii" id="ascii-art"></div>
+      <span class="line output-dim">Microsoft(R) MS-DOS(R) Version 6.22</span>
+      <span class="line output-dim">(C)Copyright Microsoft Corp 1981-1994.</span>
+      <span class="line output-dim">Memory: 640K conventional, 8192K extended</span>
+      <span class="spacer"></span>
+      <span class="line output-dim">Type <span style="color:var(--amber)">help</span> for available commands.</span>
+    </div>
+
+    <!-- Dynamic content goes here -->
+    <!-- Cursor lives INSIDE #output so insertBefore(el, cursor) works -->
+    <div id="output"><span id="cursor"></span></div>
+  </div>
+
+  <!-- Bottom hint -->
+  <div id="hint">[ Type a command or press ENTER to replay ] &nbsp; Commands: whoami | dir | run | contact | clear | help</div>
+
+  <!-- User input line -->
+  <div id="inputline">
+    <span class="prompt">C:\&gt;&nbsp;</span>
+    <input type="text" id="userinput" autocomplete="off" autocorrect="off" spellcheck="false" placeholder="type a command...">
+  </div>
+</div>
+
+<script src="assets/js/index.js"></script>
+</body>
+</html>
